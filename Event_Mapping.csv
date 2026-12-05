@@ -1,0 +1,8 @@
+Funnel stage,Event,Payload type,Trigger,Primary KPI,Production source
+Landing,page_viewed,contents,Page load or virtual page view,Qualified landing sessions,Browser
+Consideration,contents_viewed,contents,Product detail/consideration,Product engagement rate,Browser
+Intent,items_added,contents,Add item to cart,Add-to-cart rate,Browser
+Checkout,checkout_started,contents,Checkout initiated,Checkout start rate,Browser
+Purchase,order_created,contents,Confirmed paid order,Revenue / CPA / ROAS,Backend authoritative; browser optional with same event_id
+Membership trial,trial_started,plan_enrollment,Trial successfully activated,Trial starts / cost per trial,Backend authoritative
+Paid membership,subscription_created,plan_enrollment,First paid subscription confirmed,New paid members / CAC,Backend authoritative
